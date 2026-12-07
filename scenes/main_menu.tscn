@@ -1,8 +1,7 @@
 [gd_scene format=3 uid="uid://ce3rxcxmio2rj"]
 
 [ext_resource type="Texture2D" uid="uid://cw7oteentjm7e" path="res://images/Screenshot 2026-11-07 162437.png" id="1_bqqt6"]
-[ext_resource type="Theme" uid="uid://l4kiaqvvuvtw" path="res://themes/Main Menu Buttons.tres" id="2_wu84c"]
-[ext_resource type="FontFile" uid="uid://8202y7p4xkx0" path="res://themes/fonts/Commodore Angled v1.2.ttf" id="3_8ln24"]
+[ext_resource type="Theme" uid="uid://7p4crjx8fk78" path="res://themes/CDark.tres" id="3_bqqt6"]
 
 [node name="Control" type="Control" unique_id=1797237895]
 layout_mode = 3
@@ -23,67 +22,40 @@ grow_vertical = 2
 texture = ExtResource("1_bqqt6")
 expand_mode = 1
 
-[node name="ContinueButton" type="Button" parent="." unique_id=710801526]
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1283034242]
 layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.031000001
-anchor_top = 0.19900002
-anchor_right = 0.28300002
-anchor_bottom = 0.30100003
-offset_left = 0.2879982
-offset_top = 0.04798889
-offset_right = -0.016021729
-offset_bottom = -0.04801941
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = ExtResource("2_wu84c")
-theme_override_font_sizes/font_size = 32
-text = "Continue"
+theme_override_constants/separation = 25
 
-[node name="Button" type="Button" parent="." unique_id=1600480639]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.031000001
-anchor_top = 0.33
-anchor_right = 0.23400001
-anchor_bottom = 0.40300003
-offset_left = 0.2879982
-offset_top = 0.1599884
-offset_right = -0.5680237
-offset_bottom = -0.14401245
-grow_horizontal = 2
-grow_vertical = 2
-text = "New Game"
-
-[node name="Button2" type="Button" parent="." unique_id=1041245672]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.031000001
-anchor_top = 0.43500003
-anchor_right = 0.19900002
-anchor_bottom = 0.5
-offset_left = 0.2879982
-offset_top = 0.1199646
-offset_right = -0.24801636
-grow_horizontal = 2
-grow_vertical = 2
-text = "Credits"
-
-[node name="Label" type="Label" parent="." unique_id=288952676]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.21300001
-anchor_top = 0.037
-anchor_right = 0.78700006
-anchor_bottom = 0.14600001
-offset_left = -0.37602234
-offset_top = 0.024000168
-offset_right = 0.37591553
-offset_bottom = -11.608009
-grow_horizontal = 2
-theme_override_fonts/font = ExtResource("3_8ln24")
-theme_override_font_sizes/font_size = 46
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=288952676]
+layout_mode = 2
+theme = ExtResource("3_bqqt6")
+theme_type_variation = &"HeaderLarge"
 text = "COOL TITLE YAY"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
+
+[node name="ContinueButton" type="Button" parent="VBoxContainer" unique_id=710801526]
+layout_mode = 2
+theme = ExtResource("3_bqqt6")
+theme_override_font_sizes/font_size = 32
+text = "Continue"
+
+[node name="NewGameButton" type="Button" parent="VBoxContainer" unique_id=1600480639]
+custom_minimum_size = Vector2(200, 50)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.0
+theme = ExtResource("3_bqqt6")
+text = "New Game"
+
+[node name="CreditsButton" type="Button" parent="VBoxContainer" unique_id=1041245672]
+layout_mode = 2
+theme = ExtResource("3_bqqt6")
+text = "Credits"
