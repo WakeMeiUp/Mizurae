@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Mizurae V1"
-run/main_scene="uid://ce3rxcxmio2rj"
+run/main_scene="uid://dx26mn58c0lko"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
 

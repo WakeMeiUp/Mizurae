@@ -1,0 +1,22 @@
+[gd_resource type="Theme" format=3 uid="uid://bww73w3iqd6aj"]
+
+[ext_resource type="Script" uid="uid://cjmmhbp1b5312" path="res://addons/StyleboxFancy/StyleBorder.gd" id="1_st1fy"]
+[ext_resource type="Script" uid="uid://bkl6g25jwb47h" path="res://addons/StyleboxFancy/StyleBoxFancy.gd" id="2_kms7m"]
+
+[sub_resource type="StyleBox" id="StyleBox_qfoqw"]
+resource_local_to_scene = false
+resource_name = ""
+content_margin_left = -1.0
+content_margin_top = -1.0
+content_margin_right = -1.0
+content_margin_bottom = -1.0
+script = ExtResource("2_kms7m")
+color = Color(0.8872766, 0.91620183, 0.91473675, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+metadata/_custom_type_script = "uid://bkl6g25jwb47h"
+
+[resource]
+Panel/styles/panel = SubResource("StyleBox_qfoqw")

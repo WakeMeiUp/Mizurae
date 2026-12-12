@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://dx26mn58c0lko"]
+
+[ext_resource type="Texture2D" uid="uid://bvi6kban0o7hr" path="res://images/Screenshot 2026-11-07 162606.png" id="1_jwrmr"]
+[ext_resource type="Theme" uid="uid://bww73w3iqd6aj" path="res://themes/tablet_background.tres" id="2_suit2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5ctd3"]
+bg_color = Color(0.1052404, 0.10524043, 0.10524035, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nk2fr"]
+bg_color = Color(0.8431838, 0.8431839, 0.84318364, 1)
+corner_radius_top_left = 100
+corner_radius_top_right = 100
+corner_radius_bottom_right = 100
+corner_radius_bottom_left = 100
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1e7px"]
+bg_color = Color(0.4661808, 0.46618086, 0.46618068, 1)
+corner_radius_top_left = 100
+corner_radius_top_right = 100
+corner_radius_bottom_right = 100
+corner_radius_bottom_left = 100
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7serw"]
+bg_color = Color(0.6223377, 0.6223382, 0.62233794, 1)
+corner_radius_top_left = 100
+corner_radius_top_right = 100
+corner_radius_bottom_right = 100
+corner_radius_bottom_left = 100
+
+[node name="Control" type="Control" unique_id=727999848]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Screenshot20261107162606" type="Sprite2D" parent="." unique_id=1321982795]
+visible = false
+top_level = true
+position = Vector2(575, 289.50003)
+scale = Vector2(0.88325655, 0.92692304)
+texture = ExtResource("1_jwrmr")
+
+[node name="TabletBase" type="Panel" parent="." unique_id=1825382651]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_5ctd3")
+
+[node name="ScreenBG" type="Panel" parent="TabletBase" unique_id=1733973988]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.84700006
+offset_left = 107.0
+offset_top = 56.0
+offset_right = -53.0
+offset_bottom = 51.143982
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_suit2")
+
+[node name="Label" type="Label" parent="TabletBase/ScreenBG" unique_id=775200731]
+layout_mode = 0
+offset_left = 82.0
+offset_top = 116.0
+offset_right = 886.0
+offset_bottom = 456.0
+theme_override_colors/font_color = Color(0.0010853444, 0.0010853446, 0.0010853445, 1)
+theme_override_font_sizes/font_size = 40
+text = "These buttons (and all of the ones after them) probably need an hboxcontainer but I already messed that up on the main menu so I'll wait to add 
+Time to relearn how UI works for ANOTHER program "
+autowrap_mode = 3
+
+[node name="Button" type="Button" parent="TabletBase" unique_id=1789401406]
+top_level = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.47000003
+anchor_top = 0.5
+anchor_right = 0.53000003
+anchor_bottom = 0.5
+offset_left = -521.44006
+offset_top = -36.0
+offset_right = -520.56006
+offset_bottom = 35.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_nk2fr")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1e7px")
+theme_override_styles/hover = SubResource("StyleBoxFlat_7serw")

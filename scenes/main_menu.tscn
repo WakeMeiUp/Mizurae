@@ -2,6 +2,10 @@
 
 [ext_resource type="Texture2D" uid="uid://cw7oteentjm7e" path="res://images/Screenshot 2026-11-07 162437.png" id="1_bqqt6"]
 [ext_resource type="Theme" uid="uid://7p4crjx8fk78" path="res://themes/CDark.tres" id="3_bqqt6"]
+[ext_resource type="Script" uid="uid://b6uoh5njek21p" path="res://addons/AutoSizeText/ui/AutoSizeButton.gd" id="3_wu84c"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bqqt6"]
+bg_color = Color(0.84173626, 0, 0.32841268, 1)
 
 [node name="Control" type="Control" unique_id=1797237895]
 layout_mode = 3
@@ -10,6 +14,21 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="Label" type="Label" parent="." unique_id=288952676]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.15300001
+offset_top = 30.0
+offset_bottom = -0.14400482
+grow_horizontal = 2
+theme = ExtResource("3_bqqt6")
+theme_type_variation = &"HeaderLarge"
+text = "COOL TITLE YAY"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=629332731]
 visible = false
@@ -22,40 +41,78 @@ grow_vertical = 2
 texture = ExtResource("1_bqqt6")
 expand_mode = 1
 
-[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1283034242]
+[node name="Panel" type="Panel" parent="." unique_id=1989731797]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.076000005
+anchor_top = 0.29000002
+anchor_right = 0.437
+anchor_bottom = 0.4
+offset_left = -0.55200195
+offset_top = 0.07998657
+offset_right = 0.57598877
+offset_bottom = -0.2000122
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_bqqt6")
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel" unique_id=1570156866]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/separation = 25
 
-[node name="Label" type="Label" parent="VBoxContainer" unique_id=288952676]
+[node name="VBoxContainer3" type="VBoxContainer" parent="Panel/MarginContainer" unique_id=814447168]
 layout_mode = 2
-theme = ExtResource("3_bqqt6")
-theme_type_variation = &"HeaderLarge"
-text = "COOL TITLE YAY"
-horizontal_alignment = 1
-vertical_alignment = 1
-autowrap_mode = 2
+theme_override_constants/separation = 30
 
-[node name="ContinueButton" type="Button" parent="VBoxContainer" unique_id=710801526]
+[node name="MarginContainer2" type="MarginContainer" parent="Panel/MarginContainer/VBoxContainer3" unique_id=137347550]
 layout_mode = 2
-theme = ExtResource("3_bqqt6")
-theme_override_font_sizes/font_size = 32
-text = "Continue"
-
-[node name="NewGameButton" type="Button" parent="VBoxContainer" unique_id=1600480639]
-custom_minimum_size = Vector2(200, 50)
-layout_mode = 2
-size_flags_horizontal = 0
 size_flags_vertical = 3
-size_flags_stretch_ratio = 0.0
-theme = ExtResource("3_bqqt6")
-text = "New Game"
+theme_override_constants/margin_bottom = -16
 
-[node name="CreditsButton" type="Button" parent="VBoxContainer" unique_id=1041245672]
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer/VBoxContainer3/MarginContainer2" unique_id=905270668]
 layout_mode = 2
+
+[node name="ContinueButton" type="Button" parent="Panel/MarginContainer/VBoxContainer3/MarginContainer2/VBoxContainer" unique_id=1612995326]
+layout_mode = 2
+size_flags_vertical = 3
 theme = ExtResource("3_bqqt6")
-text = "Credits"
+theme_override_font_sizes/font_size = 1
+text = "
+"
+clip_text = true
+script = ExtResource("3_wu84c")
+button_text = "Continue"
+metadata/_custom_type_script = "uid://b6uoh5njek21p"
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel/MarginContainer/VBoxContainer3" unique_id=1016715073]
+layout_mode = 2
+theme_override_constants/margin_right = 100
+theme_override_constants/margin_bottom = -100
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer/VBoxContainer3/MarginContainer" unique_id=294243672]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="NewGameButton" type="Button" parent="Panel/MarginContainer/VBoxContainer3/MarginContainer/VBoxContainer" unique_id=1951968817]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("3_bqqt6")
+theme_override_font_sizes/font_size = 1
+clip_text = true
+script = ExtResource("3_wu84c")
+button_text = "New Game"
+metadata/_custom_type_script = "uid://b6uoh5njek21p"
+
+[node name="CreditsButton" type="Button" parent="Panel/MarginContainer/VBoxContainer3/MarginContainer/VBoxContainer" unique_id=440230464]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("3_bqqt6")
+theme_override_font_sizes/font_size = 1
+clip_text = true
+script = ExtResource("3_wu84c")
+button_text = "Credits"
+metadata/_custom_type_script = "uid://b6uoh5njek21p"
