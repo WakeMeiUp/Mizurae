@@ -2,6 +2,11 @@
 
 [ext_resource type="Texture2D" uid="uid://bvi6kban0o7hr" path="res://images/Screenshot 2026-11-07 162606.png" id="1_jwrmr"]
 [ext_resource type="Theme" uid="uid://bww73w3iqd6aj" path="res://themes/tablet_background.tres" id="2_suit2"]
+[ext_resource type="Script" uid="uid://cjmmhbp1b5312" path="res://addons/StyleboxFancy/StyleBorder.gd" id="3_1e7px"]
+[ext_resource type="Script" uid="uid://bkl6g25jwb47h" path="res://addons/StyleboxFancy/StyleBoxFancy.gd" id="4_7serw"]
+[ext_resource type="Theme" uid="uid://7p4crjx8fk78" path="res://themes/CDark.tres" id="5_7serw"]
+[ext_resource type="Texture2D" uid="uid://cin73ht4cqljj" path="res://images/button_textures/gear-solid.png" id="6_crc8g"]
+[ext_resource type="Script" uid="uid://c1yhm277pde7l" path="res://addons/AutoSizeText/ui/AutoSizeLabel.gd" id="7_q3dch"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5ctd3"]
 bg_color = Color(0.1052404, 0.10524043, 0.10524035, 1)
@@ -9,6 +14,21 @@ corner_radius_top_left = 50
 corner_radius_top_right = 50
 corner_radius_bottom_right = 50
 corner_radius_bottom_left = 50
+
+[sub_resource type="StyleBox" id="StyleBox_81qm8"]
+resource_local_to_scene = false
+resource_name = ""
+content_margin_left = -1.0
+content_margin_top = -1.0
+content_margin_right = -1.0
+content_margin_bottom = -1.0
+script = ExtResource("4_7serw")
+color = Color(0.48805398, 0.48805404, 0.48805404, 1)
+corner_radius_top_left = 100
+corner_radius_top_right = 100
+corner_radius_bottom_right = 100
+corner_radius_bottom_left = 100
+metadata/_custom_type_script = "uid://bkl6g25jwb47h"
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nk2fr"]
 bg_color = Color(0.8431838, 0.8431839, 0.84318364, 1)
@@ -30,6 +50,162 @@ corner_radius_top_left = 100
 corner_radius_top_right = 100
 corner_radius_bottom_right = 100
 corner_radius_bottom_left = 100
+
+[sub_resource type="GDScript" id="GDScript_81qm8"]
+script/source = "extends Button
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+
+
+func _on_pressed() -> void:
+	print(\"is this how I do this\")
+"
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_k2t3k"]
+
+[sub_resource type="Gradient" id="Gradient_ny6wr"]
+offsets = PackedFloat32Array(0, 0.67391306, 1)
+colors = PackedColorArray(0.23911291, 0.31012765, 0.36252528, 1, 0.5921569, 0.6862745, 0.75686276, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_gnwwp"]
+gradient = SubResource("Gradient_ny6wr")
+fill_from = Vector2(1, 0)
+fill_to = Vector2(1, 1)
+
+[sub_resource type="Gradient" id="Gradient_ifidj"]
+offsets = PackedFloat32Array(0, 0.6737288, 0.83474576, 0.9957627)
+colors = PackedColorArray(0.66821647, 0.6682165, 0.66821647, 1, 0.83632654, 0.83632714, 0.8363267, 0.9647059, 0.90588236, 0.90588236, 0.90588236, 0.9647059, 1, 1, 1, 0.88235295)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_qxo05"]
+gradient = SubResource("Gradient_ifidj")
+fill_from = Vector2(1, 0)
+fill_to = Vector2(0.99747473, 0.86616164)
+
+[sub_resource type="StyleBox" id="StyleBox_r70x7"]
+resource_local_to_scene = false
+resource_name = ""
+content_margin_left = -1.0
+content_margin_top = -1.0
+content_margin_right = -1.0
+content_margin_bottom = -1.0
+script = ExtResource("4_7serw")
+color = Color(0.12941177, 0.22352941, 1, 1)
+texture = SubResource("GradientTexture2D_qxo05")
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+metadata/_custom_type_script = "uid://bkl6g25jwb47h"
+
+[sub_resource type="Gradient" id="Gradient_eqgkw"]
+offsets = PackedFloat32Array(0, 0.6737288, 0.83474576, 0.9957627)
+colors = PackedColorArray(0.66821647, 0.6682165, 0.66821647, 1, 0.83632654, 0.83632714, 0.8363267, 0.9647059, 0.90588236, 0.90588236, 0.90588236, 0.9647059, 1, 1, 1, 0.88235295)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_en0lj"]
+gradient = SubResource("Gradient_eqgkw")
+fill_from = Vector2(1, 0)
+fill_to = Vector2(0.99747473, 0.86616164)
+
+[sub_resource type="StyleBox" id="StyleBox_i8yh7"]
+resource_local_to_scene = false
+resource_name = ""
+content_margin_left = -1.0
+content_margin_top = -1.0
+content_margin_right = -1.0
+content_margin_bottom = -1.0
+script = ExtResource("4_7serw")
+color = Color(0.14044744, 0.14044744, 0.14044744, 1)
+texture = SubResource("GradientTexture2D_en0lj")
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+metadata/_custom_type_script = "uid://bkl6g25jwb47h"
+
+[sub_resource type="Gradient" id="Gradient_qxo05"]
+offsets = PackedFloat32Array(0, 0.6737288, 0.83474576, 0.9957627)
+colors = PackedColorArray(0.66821647, 0.6682165, 0.66821647, 1, 0.83632654, 0.83632714, 0.8363267, 0.9647059, 0.90588236, 0.90588236, 0.90588236, 0.9647059, 1, 1, 1, 0.88235295)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_rubng"]
+gradient = SubResource("Gradient_qxo05")
+fill_from = Vector2(1, 0)
+fill_to = Vector2(0.99747473, 0.86616164)
+
+[sub_resource type="StyleBox" id="StyleBox_lwoq6"]
+resource_local_to_scene = false
+resource_name = ""
+content_margin_left = -1.0
+content_margin_top = -1.0
+content_margin_right = -1.0
+content_margin_bottom = -1.0
+script = ExtResource("4_7serw")
+color = Color(0.12941177, 0.22352941, 1, 1)
+texture = SubResource("GradientTexture2D_rubng")
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+metadata/_custom_type_script = "uid://bkl6g25jwb47h"
+
+[sub_resource type="Gradient" id="Gradient_p5d7p"]
+offsets = PackedFloat32Array(0, 0.6737288, 0.83474576, 0.9957627)
+colors = PackedColorArray(0.66821647, 0.6682165, 0.66821647, 1, 0.83632654, 0.83632714, 0.8363267, 0.9647059, 0.90588236, 0.90588236, 0.90588236, 0.9647059, 1, 1, 1, 0.88235295)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_ifidj"]
+gradient = SubResource("Gradient_p5d7p")
+fill_from = Vector2(1, 0)
+fill_to = Vector2(0.99747473, 0.86616164)
+
+[sub_resource type="StyleBox" id="StyleBox_v35ax"]
+resource_local_to_scene = false
+resource_name = ""
+content_margin_left = -1.0
+content_margin_top = -1.0
+content_margin_right = -1.0
+content_margin_bottom = -1.0
+script = ExtResource("4_7serw")
+color = Color(0.19793725, 0.19793722, 0.19793722, 1)
+texture = SubResource("GradientTexture2D_ifidj")
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+metadata/_custom_type_script = "uid://bkl6g25jwb47h"
+
+[sub_resource type="Gradient" id="Gradient_jfm7a"]
+offsets = PackedFloat32Array(0.010144928, 0.5115942, 0.82173914, 0.8884058, 1)
+colors = PackedColorArray(0.25543684, 0.6167128, 0.8602118, 1, 0.3308934, 0.6987298, 0.9255081, 1, 0.5414365, 0.83021903, 0.97012764, 1, 0.60728145, 0.8545978, 0.97441703, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_vdntn"]
+gradient = SubResource("Gradient_jfm7a")
+fill_from = Vector2(0.9965812, 0)
+fill_to = Vector2(1, 1)
+
+[sub_resource type="Gradient" id="Gradient_3mqmv"]
+offsets = PackedFloat32Array(0, 0.357971, 0.54057974, 0.6072464, 0.6826087, 0.8594203, 1)
+colors = PackedColorArray(0.1254902, 0.19607843, 0.79607844, 1, 0.2931923, 0.5604992, 0.85413873, 1, 0.42419994, 0.7136562, 0.9035146, 1, 0.48740315, 0.74508697, 0.9141054, 1, 0.56159824, 0.781984, 0.9265381, 1, 0.94595045, 0.9731213, 0.9909431, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_q8yij"]
+gradient = SubResource("Gradient_3mqmv")
+fill_from = Vector2(0.9965812, 0)
+fill_to = Vector2(1, 1)
+
+[sub_resource type="Gradient" id="Gradient_bcqr2"]
+offsets = PackedFloat32Array(0, 0.6768116, 0.98405796)
+colors = PackedColorArray(1, 1, 1, 0, 0.79774415, 0.99999994, 0.9999716, 0.7096973, 0.7090355, 0.99999994, 0.9999592, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_pvshj"]
+gradient = SubResource("Gradient_bcqr2")
+fill_from = Vector2(1, 0)
+fill_to = Vector2(1, 1)
 
 [node name="Control" type="Control" unique_id=727999848]
 layout_mode = 3
@@ -69,6 +245,7 @@ grow_vertical = 2
 theme = ExtResource("2_suit2")
 
 [node name="Label" type="Label" parent="TabletBase/ScreenBG" unique_id=775200731]
+visible = false
 layout_mode = 0
 offset_left = 82.0
 offset_top = 116.0
@@ -80,20 +257,299 @@ text = "These buttons (and all of the ones after them) probably need an hboxcont
 Time to relearn how UI works for ANOTHER program "
 autowrap_mode = 3
 
+[node name="MarginContainer" type="MarginContainer" parent="TabletBase/ScreenBG" unique_id=2024508749]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 50
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabletBase/ScreenBG/MarginContainer" unique_id=520439441]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer" unique_id=2119386205]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Button" type="Button" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1350085187]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.0
+theme_override_styles/normal = SubResource("StyleBox_81qm8")
+text = "TeI"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer" unique_id=2034782350]
+layout_mode = 2
+size_flags_vertical = 3
+
 [node name="Button" type="Button" parent="TabletBase" unique_id=1789401406]
 top_level = true
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.47000003
-anchor_top = 0.5
-anchor_right = 0.53000003
-anchor_bottom = 0.5
-offset_left = -521.44006
-offset_top = -36.0
-offset_right = -520.56006
-offset_bottom = 35.0
+anchor_left = 0.017
+anchor_top = 0.44400004
+anchor_right = 0.078
+anchor_bottom = 0.554
+offset_left = 0.41599846
+offset_top = 0.28796387
+offset_right = 0.14399719
+offset_bottom = 0.0079956055
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/normal = SubResource("StyleBoxFlat_nk2fr")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_1e7px")
 theme_override_styles/hover = SubResource("StyleBoxFlat_7serw")
+
+[node name="LargeButton" type="Button" parent="." unique_id=246311594]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.23784722
+anchor_top = 0.20987654
+anchor_right = 0.3784722
+anchor_bottom = 0.45524693
+theme = ExtResource("5_7serw")
+script = SubResource("GDScript_81qm8")
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="LargeButton" unique_id=186489518]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="LargeButton/VBoxContainer" unique_id=134650071]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 9
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="TextureRect" type="TextureRect" parent="LargeButton/VBoxContainer/MarginContainer" unique_id=471658162]
+modulate = Color(0.59062463, 0.68755776, 0.7552583, 1)
+layout_mode = 2
+texture = ExtResource("6_crc8g")
+expand_mode = 5
+
+[node name="MarginContainer" type="MarginContainer" parent="LargeButton/VBoxContainer/MarginContainer" unique_id=40260505]
+layout_mode = 2
+theme_override_constants/margin_left = -20
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = -20
+theme_override_constants/margin_bottom = -128
+
+[node name="Label" type="Label" parent="LargeButton/VBoxContainer/MarginContainer/MarginContainer" unique_id=1079609367]
+layout_mode = 2
+theme = ExtResource("5_7serw")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxEmpty_k2t3k")
+text = "Settings"
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="AutoSizeLabel" type="Label" parent="LargeButton/VBoxContainer/MarginContainer/MarginContainer" unique_id=42120895]
+visible = false
+custom_minimum_size = Vector2(1, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+text = "Settings
+"
+horizontal_alignment = 3
+vertical_alignment = 3
+autowrap_mode = 3
+clip_text = true
+text_overrun_behavior = 3
+script = ExtResource("7_q3dch")
+metadata/_custom_type_script = "uid://c1yhm277pde7l"
+
+[node name="RegularButton" type="Button" parent="." unique_id=1795585365]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.4097222
+anchor_top = 0.24382716
+anchor_right = 0.5503472
+anchor_bottom = 0.48919752
+offset_right = -42.0
+offset_bottom = -39.0
+theme = ExtResource("5_7serw")
+script = SubResource("GDScript_81qm8")
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RegularButton" unique_id=983080059]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="RegularButton/VBoxContainer" unique_id=1144945113]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 9
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="TextureRect" type="TextureRect" parent="RegularButton/VBoxContainer/MarginContainer" unique_id=2131140451]
+modulate = Color(0.59062463, 0.68755776, 0.7552583, 1)
+clip_children = 2
+layout_mode = 2
+texture = ExtResource("6_crc8g")
+expand_mode = 5
+
+[node name="TextureRect" type="TextureRect" parent="RegularButton/VBoxContainer/MarginContainer/TextureRect" unique_id=589301002]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_gnwwp")
+
+[node name="MarginContainer" type="MarginContainer" parent="RegularButton/VBoxContainer/MarginContainer" unique_id=969061992]
+layout_mode = 2
+theme_override_constants/margin_left = -20
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = -20
+theme_override_constants/margin_bottom = -93
+
+[node name="Label" type="Label" parent="RegularButton/VBoxContainer/MarginContainer/MarginContainer" unique_id=1890600198]
+clip_children = 2
+layout_mode = 2
+theme = ExtResource("5_7serw")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxEmpty_k2t3k")
+text = "Settings"
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="TextureRect" type="TextureRect" parent="RegularButton/VBoxContainer/MarginContainer/MarginContainer/Label" unique_id=1890624818]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_gnwwp")
+
+[node name="AutoSizeLabel" type="Label" parent="RegularButton/VBoxContainer/MarginContainer/MarginContainer" unique_id=1513073648]
+visible = false
+custom_minimum_size = Vector2(1, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+text = "Settings
+"
+horizontal_alignment = 3
+vertical_alignment = 3
+autowrap_mode = 3
+clip_text = true
+text_overrun_behavior = 3
+script = ExtResource("7_q3dch")
+metadata/_custom_type_script = "uid://c1yhm277pde7l"
+
+[node name="RegularButtonColored" type="Button" parent="." unique_id=402111369]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5321181
+anchor_top = 0.24382716
+anchor_right = 0.6727431
+anchor_bottom = 0.48919752
+offset_right = -42.0
+offset_bottom = -39.0
+theme = ExtResource("5_7serw")
+theme_override_styles/normal = SubResource("StyleBox_r70x7")
+theme_override_styles/pressed = SubResource("StyleBox_i8yh7")
+theme_override_styles/hover = SubResource("StyleBox_lwoq6")
+theme_override_styles/disabled = SubResource("StyleBox_v35ax")
+script = SubResource("GDScript_81qm8")
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RegularButtonColored" unique_id=152019610]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="RegularButtonColored/VBoxContainer" unique_id=355717402]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 9
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="TextureRect" type="TextureRect" parent="RegularButtonColored/VBoxContainer/MarginContainer" unique_id=375231658]
+clip_children = 2
+layout_mode = 2
+texture = ExtResource("6_crc8g")
+expand_mode = 5
+
+[node name="TextureRect" type="TextureRect" parent="RegularButtonColored/VBoxContainer/MarginContainer/TextureRect" unique_id=516101214]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_vdntn")
+
+[node name="MarginContainer" type="MarginContainer" parent="RegularButtonColored/VBoxContainer/MarginContainer" unique_id=1107340151]
+layout_mode = 2
+theme_override_constants/margin_left = -20
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = -20
+theme_override_constants/margin_bottom = -93
+
+[node name="Label" type="Label" parent="RegularButtonColored/VBoxContainer/MarginContainer/MarginContainer" unique_id=326113314]
+clip_children = 2
+layout_mode = 2
+theme = ExtResource("5_7serw")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxEmpty_k2t3k")
+text = "Settings"
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="TextureRect" type="TextureRect" parent="RegularButtonColored/VBoxContainer/MarginContainer/MarginContainer/Label" unique_id=395110817]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_q8yij")
+
+[node name="TextureRect" type="TextureRect" parent="RegularButtonColored/VBoxContainer/MarginContainer/MarginContainer/Label/TextureRect" unique_id=149048332]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -1.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_pvshj")
+
+[node name="AutoSizeLabel" type="Label" parent="RegularButtonColored/VBoxContainer/MarginContainer/MarginContainer" unique_id=1633211216]
+visible = false
+custom_minimum_size = Vector2(1, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+text = "Settings
+"
+horizontal_alignment = 3
+vertical_alignment = 3
+autowrap_mode = 3
+clip_text = true
+text_overrun_behavior = 3
+script = ExtResource("7_q3dch")
+metadata/_custom_type_script = "uid://c1yhm277pde7l"
