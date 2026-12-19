@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://bkl6g25jwb47h" path="res://addons/StyleboxFancy/StyleBoxFancy.gd" id="4_7serw"]
 [ext_resource type="Theme" uid="uid://7p4crjx8fk78" path="res://themes/CDark.tres" id="5_7serw"]
 [ext_resource type="Texture2D" uid="uid://cin73ht4cqljj" path="res://images/button_textures/gear-solid.png" id="6_crc8g"]
+[ext_resource type="Texture2D" uid="uid://csk4uihyjmbfx" path="res://images/button_textures/user-solid (1).png" id="7_crc8g"]
 [ext_resource type="Script" uid="uid://c1yhm277pde7l" path="res://addons/AutoSizeText/ui/AutoSizeLabel.gd" id="7_q3dch"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5ctd3"]
@@ -15,7 +16,19 @@ corner_radius_top_right = 50
 corner_radius_bottom_right = 50
 corner_radius_bottom_left = 50
 
-[sub_resource type="StyleBox" id="StyleBox_81qm8"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7serw"]
+load_path = "res://.godot/imported/gear-solid.png-7c13173cbec10f78695917170ce8e58f.ctex"
+
+[sub_resource type="Gradient" id="Gradient_ifidj"]
+offsets = PackedFloat32Array(0, 0.6737288, 0.83474576, 0.9957627)
+colors = PackedColorArray(0.66821647, 0.6682165, 0.66821647, 1, 0.83632654, 0.83632714, 0.8363267, 0.9647059, 0.90588236, 0.90588236, 0.90588236, 0.9647059, 1, 1, 1, 0.88235295)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_qxo05"]
+gradient = SubResource("Gradient_ifidj")
+fill_from = Vector2(1, 0)
+fill_to = Vector2(0.99747473, 0.86616164)
+
+[sub_resource type="StyleBox" id="StyleBox_q3dch"]
 resource_local_to_scene = false
 resource_name = ""
 content_margin_left = -1.0
@@ -23,11 +36,13 @@ content_margin_top = -1.0
 content_margin_right = -1.0
 content_margin_bottom = -1.0
 script = ExtResource("4_7serw")
-color = Color(0.48805398, 0.48805404, 0.48805404, 1)
-corner_radius_top_left = 100
-corner_radius_top_right = 100
-corner_radius_bottom_right = 100
-corner_radius_bottom_left = 100
+color = Color(0.18039216, 0.18039216, 0.18039216, 1)
+texture = SubResource("GradientTexture2D_qxo05")
+corner_detail = 11
+corner_radius_top_left = 500
+corner_radius_top_right = 500
+corner_radius_bottom_right = 500
+corner_radius_bottom_left = 500
 metadata/_custom_type_script = "uid://bkl6g25jwb47h"
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nk2fr"]
@@ -69,23 +84,23 @@ func _on_pressed() -> void:
 	print(\"is this how I do this\")
 "
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_k2t3k"]
-
 [sub_resource type="Gradient" id="Gradient_ny6wr"]
-offsets = PackedFloat32Array(0, 0.67391306, 1)
-colors = PackedColorArray(0.23911291, 0.31012765, 0.36252528, 1, 0.5921569, 0.6862745, 0.75686276, 1, 1, 1, 1, 1)
+offsets = PackedFloat32Array(0, 0.2747093, 0.45494187, 0.7892442, 1)
+colors = PackedColorArray(0.56292886, 0.65513384, 0.7242161, 1, 0.5921569, 0.6862745, 0.75686276, 1, 0.64119613, 0.723997, 0.7860977, 1, 0.9760797, 0.9815998, 0.9857398, 1, 1, 1, 1, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_gnwwp"]
 gradient = SubResource("Gradient_ny6wr")
 fill_from = Vector2(1, 0)
 fill_to = Vector2(1, 1)
 
-[sub_resource type="Gradient" id="Gradient_ifidj"]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_k2t3k"]
+
+[sub_resource type="Gradient" id="Gradient_81qm8"]
 offsets = PackedFloat32Array(0, 0.6737288, 0.83474576, 0.9957627)
 colors = PackedColorArray(0.66821647, 0.6682165, 0.66821647, 1, 0.83632654, 0.83632714, 0.8363267, 0.9647059, 0.90588236, 0.90588236, 0.90588236, 0.9647059, 1, 1, 1, 0.88235295)
 
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_qxo05"]
-gradient = SubResource("Gradient_ifidj")
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_k2t3k"]
+gradient = SubResource("Gradient_81qm8")
 fill_from = Vector2(1, 0)
 fill_to = Vector2(0.99747473, 0.86616164)
 
@@ -98,7 +113,7 @@ content_margin_right = -1.0
 content_margin_bottom = -1.0
 script = ExtResource("4_7serw")
 color = Color(0.12941177, 0.22352941, 1, 1)
-texture = SubResource("GradientTexture2D_qxo05")
+texture = SubResource("GradientTexture2D_k2t3k")
 corner_radius_top_left = 15
 corner_radius_top_right = 15
 corner_radius_bottom_right = 15
@@ -227,6 +242,8 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = 4.0
+offset_bottom = 2.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_5ctd3")
@@ -234,12 +251,14 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_5ctd3")
 [node name="ScreenBG" type="Panel" parent="TabletBase" unique_id=1733973988]
 layout_mode = 1
 anchors_preset = -1
-anchor_right = 1.0
-anchor_bottom = 0.84700006
-offset_left = 107.0
-offset_top = 56.0
-offset_right = -53.0
-offset_bottom = 51.143982
+anchor_left = 0.115
+anchor_top = 0.105000004
+anchor_right = 0.943
+anchor_bottom = 0.943
+offset_left = -0.06500244
+offset_top = -21.070004
+offset_right = 0.06695557
+offset_bottom = -0.11999512
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("2_suit2")
@@ -272,24 +291,182 @@ theme_override_constants/margin_bottom = 50
 [node name="VBoxContainer" type="VBoxContainer" parent="TabletBase/ScreenBG/MarginContainer" unique_id=520439441]
 layout_mode = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer" unique_id=2119386205]
+[node name="MarginContainer" type="MarginContainer" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer" unique_id=1747908916]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="TopRow" type="HBoxContainer" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer/MarginContainer" unique_id=2119386205]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+
+[node name="TeamButton" type="AspectRatioContainer" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer/MarginContainer/TopRow" unique_id=2067597763]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Button" type="Button" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer/MarginContainer/TopRow/TeamButton" unique_id=277102187]
+layout_mode = 2
+theme = ExtResource("5_7serw")
+text = "
+"
+icon = SubResource("CompressedTexture2D_7serw")
+icon_alignment = 1
+vertical_icon_alignment = 0
+expand_icon = true
+
+[node name="AutoSizeLabel" type="Label" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer/MarginContainer/TopRow/TeamButton/Button" unique_id=10052483]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -30.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 22
+text = "Team"
+horizontal_alignment = 1
+autowrap_mode = 3
+clip_text = true
+text_overrun_behavior = 3
+script = ExtResource("7_q3dch")
+metadata/_custom_type_script = "uid://c1yhm277pde7l"
+
+[node name="BagButton" type="AspectRatioContainer" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer/MarginContainer/TopRow" unique_id=1656875029]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Button" type="Button" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer/MarginContainer/TopRow/BagButton" unique_id=1851186051]
+layout_mode = 2
+theme = ExtResource("5_7serw")
+text = "
+"
+icon = SubResource("CompressedTexture2D_7serw")
+icon_alignment = 1
+vertical_icon_alignment = 0
+expand_icon = true
+
+[node name="AutoSizeLabel" type="Label" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer/MarginContainer/TopRow/BagButton/Button" unique_id=34213251]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -30.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 22
+text = "Bag"
+horizontal_alignment = 1
+autowrap_mode = 3
+clip_text = true
+text_overrun_behavior = 3
+script = ExtResource("7_q3dch")
+metadata/_custom_type_script = "uid://c1yhm277pde7l"
+
+[node name="NotebookButton" type="AspectRatioContainer" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer/MarginContainer/TopRow" unique_id=1852006317]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Button" type="Button" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer/MarginContainer/TopRow/NotebookButton" unique_id=346401153]
+layout_mode = 2
+theme = ExtResource("5_7serw")
+text = "
+"
+icon = SubResource("CompressedTexture2D_7serw")
+icon_alignment = 1
+vertical_icon_alignment = 0
+expand_icon = true
+
+[node name="AutoSizeLabel" type="Label" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer/MarginContainer/TopRow/NotebookButton/Button" unique_id=1891166165]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -30.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 22
+text = "Notebook"
+horizontal_alignment = 1
+autowrap_mode = 3
+clip_text = true
+text_overrun_behavior = 3
+script = ExtResource("7_q3dch")
+metadata/_custom_type_script = "uid://c1yhm277pde7l"
+
+[node name="SettingsButton4" type="AspectRatioContainer" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer/MarginContainer/TopRow" unique_id=2036967381]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Button" type="Button" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer/MarginContainer/TopRow/SettingsButton4" unique_id=1869283346]
+layout_mode = 2
+theme = ExtResource("5_7serw")
+text = "
+"
+icon = SubResource("CompressedTexture2D_7serw")
+icon_alignment = 1
+vertical_icon_alignment = 0
+expand_icon = true
+
+[node name="AutoSizeLabel" type="Label" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer/MarginContainer/TopRow/SettingsButton4/Button" unique_id=12131029]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -30.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 22
+text = "Settings"
+horizontal_alignment = 1
+autowrap_mode = 3
+clip_text = true
+text_overrun_behavior = 3
+script = ExtResource("7_q3dch")
+metadata/_custom_type_script = "uid://c1yhm277pde7l"
+
+[node name="BottomRow" type="HBoxContainer" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer" unique_id=2034782350]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="Button" type="Button" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1350085187]
-visible = false
+[node name="ProfileButton" type="AspectRatioContainer" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer/BottomRow" unique_id=1413857277]
 layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-size_flags_stretch_ratio = 0.0
-theme_override_styles/normal = SubResource("StyleBox_81qm8")
-text = "TeI"
+size_flags_horizontal = 3
 
-[node name="HBoxContainer2" type="HBoxContainer" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer" unique_id=2034782350]
+[node name="Button" type="Button" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer/BottomRow/ProfileButton" unique_id=1798278462]
 layout_mode = 2
-size_flags_vertical = 3
+theme = ExtResource("5_7serw")
+theme_override_styles/normal = SubResource("StyleBox_q3dch")
+icon_alignment = 1
+vertical_icon_alignment = 0
+expand_icon = true
 
-[node name="Button" type="Button" parent="TabletBase" unique_id=1789401406]
+[node name="MarginContainer" type="MarginContainer" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer/BottomRow/ProfileButton/Button" unique_id=2072477463]
+layout_mode = 0
+offset_right = 231.0
+offset_bottom = 231.0
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="TextureRect" type="TextureRect" parent="TabletBase/ScreenBG/MarginContainer/VBoxContainer/BottomRow/ProfileButton/Button/MarginContainer" unique_id=32594170]
+layout_mode = 2
+texture = ExtResource("7_crc8g")
+expand_mode = 5
+
+[node name="HomeButton" type="Button" parent="TabletBase" unique_id=1789401406]
 top_level = true
 layout_mode = 1
 anchors_preset = -1
@@ -307,83 +484,22 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_nk2fr")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_1e7px")
 theme_override_styles/hover = SubResource("StyleBoxFlat_7serw")
 
-[node name="LargeButton" type="Button" parent="." unique_id=246311594]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.23784722
-anchor_top = 0.20987654
-anchor_right = 0.3784722
-anchor_bottom = 0.45524693
-theme = ExtResource("5_7serw")
-script = SubResource("GDScript_81qm8")
-metadata/_edit_use_anchors_ = true
-
-[node name="VBoxContainer" type="VBoxContainer" parent="LargeButton" unique_id=186489518]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="MarginContainer" type="MarginContainer" parent="LargeButton/VBoxContainer" unique_id=134650071]
-layout_mode = 2
-theme_override_constants/margin_left = 20
-theme_override_constants/margin_top = 9
-theme_override_constants/margin_right = 20
-theme_override_constants/margin_bottom = 20
-
-[node name="TextureRect" type="TextureRect" parent="LargeButton/VBoxContainer/MarginContainer" unique_id=471658162]
-modulate = Color(0.59062463, 0.68755776, 0.7552583, 1)
-layout_mode = 2
-texture = ExtResource("6_crc8g")
-expand_mode = 5
-
-[node name="MarginContainer" type="MarginContainer" parent="LargeButton/VBoxContainer/MarginContainer" unique_id=40260505]
-layout_mode = 2
-theme_override_constants/margin_left = -20
-theme_override_constants/margin_top = 5
-theme_override_constants/margin_right = -20
-theme_override_constants/margin_bottom = -128
-
-[node name="Label" type="Label" parent="LargeButton/VBoxContainer/MarginContainer/MarginContainer" unique_id=1079609367]
-layout_mode = 2
-theme = ExtResource("5_7serw")
-theme_override_font_sizes/font_size = 25
-theme_override_styles/normal = SubResource("StyleBoxEmpty_k2t3k")
-text = "Settings"
-horizontal_alignment = 1
-vertical_alignment = 2
-
-[node name="AutoSizeLabel" type="Label" parent="LargeButton/VBoxContainer/MarginContainer/MarginContainer" unique_id=42120895]
+[node name="UnusedButtons" type="Container" parent="." unique_id=594157050]
 visible = false
-custom_minimum_size = Vector2(1, 1)
-layout_mode = 2
-theme_override_font_sizes/font_size = 8
-text = "Settings
-"
-horizontal_alignment = 3
-vertical_alignment = 3
-autowrap_mode = 3
-clip_text = true
-text_overrun_behavior = 3
-script = ExtResource("7_q3dch")
-metadata/_custom_type_script = "uid://c1yhm277pde7l"
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
 
-[node name="RegularButton" type="Button" parent="." unique_id=1795585365]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.4097222
-anchor_top = 0.24382716
-anchor_right = 0.5503472
-anchor_bottom = 0.48919752
-offset_right = -42.0
-offset_bottom = -39.0
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="UnusedButtons" unique_id=1728548750]
+layout_mode = 2
+
+[node name="RegularButton" type="Button" parent="UnusedButtons/AspectRatioContainer" unique_id=1795585365]
+layout_mode = 2
 theme = ExtResource("5_7serw")
 script = SubResource("GDScript_81qm8")
 metadata/_edit_use_anchors_ = true
 
-[node name="VBoxContainer" type="VBoxContainer" parent="RegularButton" unique_id=983080059]
+[node name="VBoxContainer" type="VBoxContainer" parent="UnusedButtons/AspectRatioContainer/RegularButton" unique_id=983080059]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -391,37 +507,38 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="RegularButton/VBoxContainer" unique_id=1144945113]
+[node name="MarginContainer" type="MarginContainer" parent="UnusedButtons/AspectRatioContainer/RegularButton/VBoxContainer" unique_id=1144945113]
 layout_mode = 2
 theme_override_constants/margin_left = 20
 theme_override_constants/margin_top = 9
 theme_override_constants/margin_right = 20
 theme_override_constants/margin_bottom = 20
 
-[node name="TextureRect" type="TextureRect" parent="RegularButton/VBoxContainer/MarginContainer" unique_id=2131140451]
+[node name="TextureRect" type="TextureRect" parent="UnusedButtons/AspectRatioContainer/RegularButton/VBoxContainer/MarginContainer" unique_id=2131140451]
 modulate = Color(0.59062463, 0.68755776, 0.7552583, 1)
 clip_children = 2
 layout_mode = 2
 texture = ExtResource("6_crc8g")
 expand_mode = 5
 
-[node name="TextureRect" type="TextureRect" parent="RegularButton/VBoxContainer/MarginContainer/TextureRect" unique_id=589301002]
+[node name="TextureRect" type="TextureRect" parent="UnusedButtons/AspectRatioContainer/RegularButton/VBoxContainer/MarginContainer/TextureRect" unique_id=589301002]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("5_7serw")
 texture = SubResource("GradientTexture2D_gnwwp")
 
-[node name="MarginContainer" type="MarginContainer" parent="RegularButton/VBoxContainer/MarginContainer" unique_id=969061992]
+[node name="MarginContainer" type="MarginContainer" parent="UnusedButtons/AspectRatioContainer/RegularButton/VBoxContainer/MarginContainer" unique_id=969061992]
 layout_mode = 2
 theme_override_constants/margin_left = -20
 theme_override_constants/margin_top = 5
 theme_override_constants/margin_right = -20
 theme_override_constants/margin_bottom = -93
 
-[node name="Label" type="Label" parent="RegularButton/VBoxContainer/MarginContainer/MarginContainer" unique_id=1890600198]
+[node name="Label" type="Label" parent="UnusedButtons/AspectRatioContainer/RegularButton/VBoxContainer/MarginContainer/MarginContainer" unique_id=1890600198]
 clip_children = 2
 layout_mode = 2
 theme = ExtResource("5_7serw")
@@ -431,7 +548,7 @@ text = "Settings"
 horizontal_alignment = 1
 vertical_alignment = 2
 
-[node name="TextureRect" type="TextureRect" parent="RegularButton/VBoxContainer/MarginContainer/MarginContainer/Label" unique_id=1890624818]
+[node name="TextureRect" type="TextureRect" parent="UnusedButtons/AspectRatioContainer/RegularButton/VBoxContainer/MarginContainer/MarginContainer/Label" unique_id=1890624818]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -440,7 +557,7 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = SubResource("GradientTexture2D_gnwwp")
 
-[node name="AutoSizeLabel" type="Label" parent="RegularButton/VBoxContainer/MarginContainer/MarginContainer" unique_id=1513073648]
+[node name="AutoSizeLabel" type="Label" parent="UnusedButtons/AspectRatioContainer/RegularButton/VBoxContainer/MarginContainer/MarginContainer" unique_id=1513073648]
 visible = false
 custom_minimum_size = Vector2(1, 1)
 layout_mode = 2
@@ -455,15 +572,9 @@ text_overrun_behavior = 3
 script = ExtResource("7_q3dch")
 metadata/_custom_type_script = "uid://c1yhm277pde7l"
 
-[node name="RegularButtonColored" type="Button" parent="." unique_id=402111369]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.5321181
-anchor_top = 0.24382716
-anchor_right = 0.6727431
-anchor_bottom = 0.48919752
-offset_right = -42.0
-offset_bottom = -39.0
+[node name="RegularButtonColored" type="Button" parent="UnusedButtons" unique_id=402111369]
+visible = false
+layout_mode = 2
 theme = ExtResource("5_7serw")
 theme_override_styles/normal = SubResource("StyleBox_r70x7")
 theme_override_styles/pressed = SubResource("StyleBox_i8yh7")
@@ -472,7 +583,7 @@ theme_override_styles/disabled = SubResource("StyleBox_v35ax")
 script = SubResource("GDScript_81qm8")
 metadata/_edit_use_anchors_ = true
 
-[node name="VBoxContainer" type="VBoxContainer" parent="RegularButtonColored" unique_id=152019610]
+[node name="VBoxContainer" type="VBoxContainer" parent="UnusedButtons/RegularButtonColored" unique_id=152019610]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -480,20 +591,20 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="RegularButtonColored/VBoxContainer" unique_id=355717402]
+[node name="MarginContainer" type="MarginContainer" parent="UnusedButtons/RegularButtonColored/VBoxContainer" unique_id=355717402]
 layout_mode = 2
 theme_override_constants/margin_left = 20
 theme_override_constants/margin_top = 9
 theme_override_constants/margin_right = 20
 theme_override_constants/margin_bottom = 20
 
-[node name="TextureRect" type="TextureRect" parent="RegularButtonColored/VBoxContainer/MarginContainer" unique_id=375231658]
+[node name="TextureRect" type="TextureRect" parent="UnusedButtons/RegularButtonColored/VBoxContainer/MarginContainer" unique_id=375231658]
 clip_children = 2
 layout_mode = 2
 texture = ExtResource("6_crc8g")
 expand_mode = 5
 
-[node name="TextureRect" type="TextureRect" parent="RegularButtonColored/VBoxContainer/MarginContainer/TextureRect" unique_id=516101214]
+[node name="TextureRect" type="TextureRect" parent="UnusedButtons/RegularButtonColored/VBoxContainer/MarginContainer/TextureRect" unique_id=516101214]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -502,14 +613,14 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = SubResource("GradientTexture2D_vdntn")
 
-[node name="MarginContainer" type="MarginContainer" parent="RegularButtonColored/VBoxContainer/MarginContainer" unique_id=1107340151]
+[node name="MarginContainer" type="MarginContainer" parent="UnusedButtons/RegularButtonColored/VBoxContainer/MarginContainer" unique_id=1107340151]
 layout_mode = 2
 theme_override_constants/margin_left = -20
 theme_override_constants/margin_top = 5
 theme_override_constants/margin_right = -20
 theme_override_constants/margin_bottom = -93
 
-[node name="Label" type="Label" parent="RegularButtonColored/VBoxContainer/MarginContainer/MarginContainer" unique_id=326113314]
+[node name="Label" type="Label" parent="UnusedButtons/RegularButtonColored/VBoxContainer/MarginContainer/MarginContainer" unique_id=326113314]
 clip_children = 2
 layout_mode = 2
 theme = ExtResource("5_7serw")
@@ -519,7 +630,7 @@ text = "Settings"
 horizontal_alignment = 1
 vertical_alignment = 2
 
-[node name="TextureRect" type="TextureRect" parent="RegularButtonColored/VBoxContainer/MarginContainer/MarginContainer/Label" unique_id=395110817]
+[node name="TextureRect" type="TextureRect" parent="UnusedButtons/RegularButtonColored/VBoxContainer/MarginContainer/MarginContainer/Label" unique_id=395110817]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -528,7 +639,7 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = SubResource("GradientTexture2D_q8yij")
 
-[node name="TextureRect" type="TextureRect" parent="RegularButtonColored/VBoxContainer/MarginContainer/MarginContainer/Label/TextureRect" unique_id=149048332]
+[node name="TextureRect" type="TextureRect" parent="UnusedButtons/RegularButtonColored/VBoxContainer/MarginContainer/MarginContainer/Label/TextureRect" unique_id=149048332]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -539,7 +650,66 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = SubResource("GradientTexture2D_pvshj")
 
-[node name="AutoSizeLabel" type="Label" parent="RegularButtonColored/VBoxContainer/MarginContainer/MarginContainer" unique_id=1633211216]
+[node name="AutoSizeLabel" type="Label" parent="UnusedButtons/RegularButtonColored/VBoxContainer/MarginContainer/MarginContainer" unique_id=1633211216]
+visible = false
+custom_minimum_size = Vector2(1, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+text = "Settings
+"
+horizontal_alignment = 3
+vertical_alignment = 3
+autowrap_mode = 3
+clip_text = true
+text_overrun_behavior = 3
+script = ExtResource("7_q3dch")
+metadata/_custom_type_script = "uid://c1yhm277pde7l"
+
+[node name="LargeButton" type="Button" parent="UnusedButtons" unique_id=246311594]
+visible = false
+layout_mode = 2
+theme = ExtResource("5_7serw")
+script = SubResource("GDScript_81qm8")
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UnusedButtons/LargeButton" unique_id=186489518]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="UnusedButtons/LargeButton/VBoxContainer" unique_id=134650071]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 9
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="TextureRect" type="TextureRect" parent="UnusedButtons/LargeButton/VBoxContainer/MarginContainer" unique_id=471658162]
+modulate = Color(0.59062463, 0.68755776, 0.7552583, 1)
+layout_mode = 2
+texture = ExtResource("6_crc8g")
+expand_mode = 5
+
+[node name="MarginContainer" type="MarginContainer" parent="UnusedButtons/LargeButton/VBoxContainer/MarginContainer" unique_id=40260505]
+layout_mode = 2
+theme_override_constants/margin_left = -20
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = -20
+theme_override_constants/margin_bottom = -128
+
+[node name="Label" type="Label" parent="UnusedButtons/LargeButton/VBoxContainer/MarginContainer/MarginContainer" unique_id=1079609367]
+layout_mode = 2
+theme = ExtResource("5_7serw")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxEmpty_k2t3k")
+text = "Settings"
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="AutoSizeLabel" type="Label" parent="UnusedButtons/LargeButton/VBoxContainer/MarginContainer/MarginContainer" unique_id=42120895]
 visible = false
 custom_minimum_size = Vector2(1, 1)
 layout_mode = 2
